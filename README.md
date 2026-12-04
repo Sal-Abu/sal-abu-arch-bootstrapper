@@ -5,6 +5,8 @@ Hyprland desktop (or a lean Arch-based server), with one interactive script.
 
 ## What it sets up
 
+![image](/media/image.png)
+
 - **Desktop:** Hyprland (Lua config) with the Noctalia shell: bar, launcher,
   lock screen, notifications.
 - **Login screen:** greetd with the Noctalia greeter (default) or SDDM.
