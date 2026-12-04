@@ -1,0 +1,11 @@
+// /etc/polkit-1/rules.d/50-greetd-switch-user.rules
+// Lets the user at the active local session start the switch-user login
+// screen without a password. Only "start" of this one unit is allowed.
+polkit.addRule(function (action, subject) {
+    if (action.id == "org.freedesktop.systemd1.manage-units" &&
+        action.lookup("unit") == "greetd-switch-user.service" &&
+        action.lookup("verb") == "start" &&
+        subject.local && subject.active) {
+        return polkit.Result.YES;
+    }
+});

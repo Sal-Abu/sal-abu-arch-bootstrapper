@@ -1,0 +1,6 @@
+# ~/.config/yazi/theme.toml
+# Tab colours to match the Noctalia gold palette.
+
+[tabs]
+active   = { fg = "#131313", bg = "#d7c483", bold = true }
+inactive = { fg = "#c6c6c6", bg = "#1f1f1f" }

@@ -1,0 +1,42 @@
+# ~/.config/git/config
+# Git reads this XDG location as well as ~/.gitconfig.
+# Your name and email are NOT stored here. install.sh writes them to
+# ~/.config/git/user, which is included below, so this file stays general.
+
+[include]
+    path = ~/.config/git/user
+
+[init]
+    defaultBranch = main
+
+[credential]
+    # Store HTTPS credentials in the gnome-keyring secret store
+    helper = /usr/lib/git-core/git-credential-libsecret
+
+[core]
+    pager = delta              # side-by-side capable, syntax-highlighted diffs
+
+[interactive]
+    diffFilter = delta --color-only
+
+[delta]
+    navigate = true            # n / N jump between files in a diff
+    dark = true
+
+[diff]
+    colorMoved = default       # show moved lines in a different colour
+
+[merge]
+    conflictStyle = zdiff3     # conflicts also show the common ancestor
+
+[pull]
+    ff = only                  # never create merge commits on pull; rebase or merge yourself
+
+[rerere]
+    enabled = true             # remember how a conflict was resolved and reuse it
+
+# Optional: sign commits with GPG (see README.md, "GPG").
+# [user]
+#     signingkey = <KEY-ID>
+# [commit]
+#     gpgsign = true

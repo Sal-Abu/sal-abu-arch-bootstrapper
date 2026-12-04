@@ -1,0 +1,8 @@
+# Generated files that should never be committed
+*.zcompdump*
+config/nvim/spell/*.spl
+*.swp
+.claude/
+.mcp.json
+# Kept in the folder but not tracked for now
+GUIDE.md

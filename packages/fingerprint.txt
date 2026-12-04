@@ -1,0 +1,2 @@
+# fingerprint: fingerprint reader support. PAM is set up by fp-sudo / fp-sddm.
+fprintd                     # daemon + fprintd-enroll / fprintd-verify (pulls in libfprint)

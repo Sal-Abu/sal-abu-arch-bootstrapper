@@ -1,0 +1,7 @@
+# base: build tools and installer helpers. Required.
+# Format: one package per line, text after # is a comment.
+# AUR packages are written as aur:<name> (built with paru).
+base-devel                  # makepkg (AUR), C compiler (tree-sitter parsers, telescope-fzf-native)
+git
+curl
+rsync

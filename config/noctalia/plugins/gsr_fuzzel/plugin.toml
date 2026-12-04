@@ -1,0 +1,35 @@
+# Bar widget for the gsr-record fuzzel script.
+# Shows idle / recording / paused state and elapsed time by reading the state
+# file gsr-record writes to $XDG_RUNTIME_DIR/gsr-record/state.
+#
+# Left click  : open the gsr-record menu (start menu, or stop/pause menu while recording)
+# Right click : stop and save while recording; quick-record the focused monitor when idle
+
+id = "user/gsr_fuzzel"
+name = "GSR Fuzzel Recorder"
+version = "1.0.0"
+plugin_api = 24
+author = "user"
+license = "MIT"
+icon = "video"
+description = "Status widget and launcher for the gsr-record fuzzel script."
+dependencies = ["gpu-screen-recorder", "fuzzel", "slurp", "jq"]
+tags = ["recording", "video"]
+
+[[setting]]
+key = "script"
+type = "file"
+label_key = "settings.script.label"
+description_key = "settings.script.description"
+default = "~/.local/bin/gsr-record"
+
+[[setting]]
+key = "hide_idle"
+type = "bool"
+label_key = "settings.hide_idle.label"
+description_key = "settings.hide_idle.description"
+default = false
+
+[[widget]]
+id = "recorder"
+entry = "widget.luau"

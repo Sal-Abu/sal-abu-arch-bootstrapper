@@ -1,0 +1,7 @@
+# /etc/systemd/system/getty@tty1.service.d/autologin.conf
+# Console autologin on tty1 (Arch wiki, "Getty"). Installed by install.sh
+# (component "autologin") when SDDM isn't used. @USER@ is filled in by the
+# installer. Undo: sudo rm this file.
+[Service]
+ExecStart=
+ExecStart=-/sbin/agetty -o '-p -f -- \\u' --noclear --autologin @USER@ %I $TERM

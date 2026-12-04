@@ -1,0 +1,14 @@
+# nvim-ide: Neovim with its plugins, LSP servers and linters.
+neovim
+python                      # F2 runner
+unzip
+lua-language-server         # LSP servers (nvim-lspconfig, lsp.lua)
+pyright
+bash-language-server
+tree-sitter-cli             # nvim-treesitter (main) compiles parsers with it
+ripgrep                     # telescope live grep
+fd                          # telescope file finder
+eslint_d                    # linters used by nvim-lint
+python-flake8
+luacheck
+shellcheck

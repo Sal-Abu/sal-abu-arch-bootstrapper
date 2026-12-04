@@ -1,0 +1,2 @@
+# firmware: firmware updates from LVFS (UEFI, SSDs, docks). Apply with fwupdmgr update.
+fwupd

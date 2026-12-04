@@ -1,0 +1,13 @@
+# kde: Dolphin and KDE/Qt integration outside Plasma (QT_QPA_PLATFORMTHEME=kde).
+dolphin
+ark                         # archives in Dolphin
+kio-extras                  # Dolphin: SMB/SFTP, thumbnails, man:/ etc.
+ffmpegthumbs                # Dolphin: video thumbnails
+kdegraphics-thumbnailers    # Dolphin: PDF/image thumbnails
+plasma-integration
+kde-cli-tools
+archlinux-xdg-menu          # XDG_MENU_PREFIX=arch-: Dolphin "Open with" menus
+breeze                      # Qt widget style and cursor
+qt6ct                       # Qt settings tool, for manual tweaks
+kvantum                     # extra Qt theme engine
+nwg-look                    # GTK theme, icon and cursor settings

@@ -1,0 +1,2 @@
+# firewall: deny incoming, allow outgoing.
+ufw

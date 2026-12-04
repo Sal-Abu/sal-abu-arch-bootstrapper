@@ -1,0 +1,9 @@
+# /etc/sddm.conf.d/20-autologin.conf
+# Log in automatically at boot. Installed by install.sh (component
+# "autologin"); @USER@ and @SESSION@ are filled in by the installer.
+# Autologin leaves the keyring locked: it asks for its password once.
+
+[Autologin]
+User=@USER@
+Session=@SESSION@
+Relogin=false

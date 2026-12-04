@@ -1,0 +1,12 @@
+# /etc/greetd/switch-user.toml: a second greetd, started on demand by
+# greetd-switch-user.service (Noctalia's switch-user button), so another user
+# can log in while your session keeps running. It takes the next free VT and
+# switches to it.
+
+[terminal]
+vt = "next"
+switch = true
+
+[default_session]
+command = "/usr/bin/noctalia-greeter-session"
+user = "greeter"

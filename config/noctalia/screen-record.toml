@@ -1,0 +1,13 @@
+# ~/.config/noctalia/switch-user.toml
+# Bar button that switches to another user's session, or opens the SDDM
+# login screen for a user who isn't logged in (scripts/switch-user.sh).
+# Noctalia loads every *.toml in this folder. The button is placed in the bar
+# by the `center` list in config.toml.
+
+[widget.record-screen]
+type = "custom_button"
+glyph = "video"
+tooltip = "Record Screen"
+
+[widget.record-screen.actions]
+left = "exec ~/.config/noctalia/scripts/record-screen.sh"

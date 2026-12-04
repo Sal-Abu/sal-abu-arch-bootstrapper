@@ -1,0 +1,12 @@
+# ~/.config/vlc/vlcrc
+# VLC preferences. Only the settings changed from the defaults are kept; VLC
+# fills in the rest and rewrites this file when you change preferences.
+
+[qt] # Qt interface
+# Don't ask about network metadata access on first start
+qt-privacy-ask=0
+
+[core] # core program
+# Playlist: shuffle and loop all
+random=1
+repeat=1

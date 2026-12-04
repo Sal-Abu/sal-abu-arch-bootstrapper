@@ -1,0 +1,9 @@
+# /etc/greetd/config.toml: greetd with the Noctalia greeter (install.sh,
+# component "greetd"). Autologin adds an [initial_session] below.
+
+[terminal]
+vt = 1
+
+[default_session]
+command = "/usr/bin/noctalia-greeter-session"
+user = "greeter"

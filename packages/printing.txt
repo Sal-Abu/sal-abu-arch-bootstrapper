@@ -1,0 +1,14 @@
+# printing: CUPS printing, network printer discovery, scanning.
+cups
+cups-pdf                    # "Print to PDF" printer
+system-config-printer       # printer settings GUI
+ghostscript
+gutenprint                  # drivers for many inkjets
+foomatic-db-engine
+foomatic-db
+foomatic-db-ppds
+avahi                       # finds network printers and scanners
+nss-mdns                    # resolve *.local host names
+sane
+sane-airscan                # driverless network scanners
+skanlite                    # scanning GUI

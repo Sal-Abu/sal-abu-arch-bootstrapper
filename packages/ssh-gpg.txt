@@ -1,0 +1,5 @@
+# ssh-gpg: SSH client with the keyring agent, GnuPG.
+openssh                     # ssh client (sshd is installed but NOT enabled)
+gcr-4                       # gcr-ssh-agent: SSH agent tied to gnome-keyring
+gnupg
+pinentry                    # passphrase dialogs (pinentry-qt)

@@ -1,0 +1,39 @@
+# hyprland: the compositor and the session services its binds and bar use. Required.
+hyprland                    # compositor, Lua config (0.55+)
+xdg-desktop-portal-hyprland # screen sharing, screenshots for apps
+xdg-desktop-portal-gtk      # file chooser and settings portal
+hyprpolkitagent             # password prompts for privileged actions
+qt6-wayland
+qt5-wayland
+
+# --- Audio
+pipewire
+pipewire-pulse
+pipewire-alsa
+pipewire-jack
+wireplumber                 # wpctl (volume binds)
+pavucontrol                 # mixer GUI
+playerctl                   # media keys (XF86AudioPlay, ...)
+
+# --- Hardware and system services used by the bar and binds
+brightnessctl               # F5/F6 brightness
+power-profiles-daemon       # powerprofilesctl (lid binds, battery widget)
+networkmanager              # network widget
+bluez
+bluez-utils                 # bluetooth widget, *connect.sh scripts
+udisks2
+udiskie                     # auto-mount (autostart.lua)
+gnome-keyring               # secret store: git credentials, SSH agent (gcr-ssh-agent)
+libsecret
+libnotify                   # notify-send
+xdg-user-dirs               # ~/Documents, ~/Videos, ... (used by binds and scripts)
+xdg-utils                   # xdg-open (foot URL launcher, Noctalia)
+
+# --- Clipboard
+wl-clipboard                # wl-copy / wl-paste
+cliphist                    # clipboard history
+
+# --- General fonts
+noto-fonts                  # general fallback
+noto-fonts-emoji
+noto-fonts-cjk              # Chinese / Japanese / Korean text (file names, song titles)

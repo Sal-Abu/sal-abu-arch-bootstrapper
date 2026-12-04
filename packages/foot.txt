@@ -1,0 +1,3 @@
+# foot: the terminal. Required.
+foot                        # terminal (+ foot-server.socket)
+ttf-firacode-nerd           # foot terminal font (icons in nvim, yazi)

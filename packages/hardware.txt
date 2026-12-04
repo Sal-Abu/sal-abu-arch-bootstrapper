@@ -1,0 +1,8 @@
+# hardware: firmware, compressed swap, filesystem tools.
+# CPU microcode (amd-ucode or intel-ucode) is added automatically by install.sh.
+sof-firmware                # audio on recent laptops
+alsa-utils                  # alsamixer, speaker-test
+zram-generator              # compressed swap in RAM
+ntfs-3g                     # mount Windows drives
+exfatprogs                  # mount exFAT USB sticks / SD cards
+dosfstools                  # FAT32

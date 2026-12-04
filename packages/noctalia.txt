@@ -1,0 +1,10 @@
+# noctalia: the desktop shell (bar, launcher, lock screen, notifications). Required.
+noctalia                    # shell: bar, launcher, lock screen, notifications, theming
+ttf-fira-code               # Noctalia bar and shell font ("Fira Code")
+cava                        # audio visualiser data for the bar widget
+fuzzel                      # menus in the Noctalia scripts (config: config/fuzzel)
+
+# --- Screen recorder: noctalia/scripts/gsr-record + the gsr_fuzzel bar widget
+gpu-screen-recorder         # the recorder
+jq                          # gsr-record: reads hyprctl monitor JSON
+slurp                       # gsr-record: region recording

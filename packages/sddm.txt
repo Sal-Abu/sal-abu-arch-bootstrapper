@@ -1,0 +1,5 @@
+# sddm: login screen (SDDM with the Plasma "Breeze" greeter theme).
+sddm
+plasma-desktop              # provides the Breeze SDDM theme (/usr/share/sddm/themes/breeze)
+sddm-kcm                    # SDDM settings page (optional GUI for the theme)
+breeze                      # Qt widget style, also pulls in breeze-cursors and breeze-icons

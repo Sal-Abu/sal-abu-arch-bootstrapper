@@ -1,0 +1,310 @@
+# ~/.config/noctalia/config.toml
+# Noctalia shell: bar, launcher, lock screen, idle, session menu, theming.
+# Noctalia rewrites this file when you change settings in its GUI, so these
+# comments may be lost after the first save.
+#
+# Other files here:
+#   palettes/noctalia_gold.json    colour palette (theme.custom_palette below)
+#   switch-user.toml               "switch-user" bar button
+#   plugins/gsr_fuzzel/            screen recorder bar widget (user/gsr_fuzzel:recorder)
+#   scripts/                       switch-user.sh and gsr-record (gpu-screen-recorder + fuzzel)
+
+# --- Bar: one bar called "Statusbar". Widgets are grouped into capsules (g1-g9).
+[bar]
+order = [ "Statusbar" ]
+
+    [bar.Statusbar]
+    capsule = true
+    center = [ "group:g8", "user/gsr_fuzzel:recorder", "group:g9", "switch-user", "notifications" ]
+    end = [ "group:g3", "group:g1", "media", "group:g4", "group:g5" ]
+    font_family = "Fira Code"
+    layer = "overlay"
+    margin_ends = 0
+    padding = 0
+    scale = 1.1500000096857548
+    start = [ "group:g2", "group:g6", "group:g7", "audio_visualizer" ]
+    thickness = 40
+
+        [[bar.Statusbar.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g1"
+        members = [ "clipboard", "brightness" ]
+        opacity = 1.0
+        padding = 6.0
+
+        [[bar.Statusbar.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g2"
+        members = [ "workspaces", "tray" ]
+        opacity = 1.0
+        padding = 6.0
+
+        [[bar.Statusbar.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g3"
+        members = [ "volume", "input_volume" ]
+        opacity = 1.0
+        padding = 6.0
+
+        [[bar.Statusbar.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g4"
+        members = [ "bluetooth", "network" ]
+        opacity = 1.0
+        padding = 6.0
+
+        [[bar.Statusbar.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g5"
+        members = [ "battery", "session" ]
+        opacity = 1.0
+        padding = 6.0
+
+        [[bar.Statusbar.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g6"
+        members = [ "sysmon", "temp", "ram" ]
+        opacity = 1.0
+        padding = 6.0
+
+        [[bar.Statusbar.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g7"
+        members = [ "network_tx", "network_rx" ]
+        opacity = 1.0
+        padding = 6.0
+
+        [[bar.Statusbar.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g8"
+        members = [ "caffeine" ]
+        opacity = 1.0
+        padding = 6.0
+
+        [[bar.Statusbar.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g9"
+        members = [ "clock" ]
+        opacity = 1.0
+        padding = 6.0
+
+[battery]
+warning_threshold = 20
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+# --- Idle: screen off at 5 min, lock at ~6.5 min, suspend at 10 min (seconds)
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 400.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = true
+    timeout = 600.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    timeout = 300.0
+
+# --- Plugins: the screen recorder widget, loaded from ~/.config/noctalia/plugins.
+# install.sh rewrites /home/user to the real home folder.
+[plugins]
+enabled = [ "user/gsr_fuzzel" ]
+
+    [[plugins.source]]
+    kind = "path"
+    location = "/home/user/.config/noctalia/plugins"
+    name = "dotfiles"
+
+[plugin_settings."user/gsr_fuzzel"]
+hide_idle = false
+script = "~/.config/noctalia/scripts/record-screen.sh"
+
+# Weather location: set your city, e.g. "Berlin, Germany".
+[location]
+address = ""
+
+# --- Lock screen login box, positioned for the 1920x1200 eDP-1 panel
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 1018.0
+    output = "eDP-1"
+    placement_height = 1200.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[osd]
+scale = 1.5000000149011612
+
+[shell]
+corner_radius_scale = 1.5000000223517418
+font_family = "Fira Code"
+settings_show_advanced = false
+show_close_buttons = false
+telemetry_enabled = true   # sends anonymous usage data to the Noctalia project
+
+    [shell.launcher]
+    default_view = "pinned"
+    pinned = [ "brave-browser", "org.kde.dolphin", "dev.noctalia.Noctalia" ]
+    search_position = "top"
+
+    [[shell.session.actions]]
+    action = "lock"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "1"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "logout"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "2"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "lock_and_suspend"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "3"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "reboot"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "4"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "shutdown"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "5"
+    variant = "destructive"
+
+    [[shell.session.actions]]
+    action = "reboot_uefi"
+    command = "systemctl reboot --firmware-setup"   # reboot into UEFI/BIOS setup
+    countdown_seconds = 0.0
+    enabled = true
+    glyph = "ad-2"
+    lockscreen_shortcut = "Escape"
+    variant = "default"
+
+# --- Theme: colours come from palettes/noctalia_gold.json. Noctalia renders
+# them into config files for the apps listed in builtin_ids (btop, cava,
+# foot, GTK, Hyprland, KDE/Qt). Those generated files are overwritten on
+# every theme change.
+[theme]
+community_palette = "Jiva"
+custom_palette = "noctalia_gold"
+source = "custom"
+wallpaper_scheme = "m3-monochrome"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "cava", "foot", "gtk3", "gtk4", "hyprland", "kcolorscheme", "qt" ]
+
+[wallpaper]
+enabled = false
+
+    [wallpaper.default]
+    path = "/usr/share/noctalia/assets/noctalia-wallpaper.png"
+
+    [wallpaper.last]
+    path = "/usr/share/noctalia/assets/noctalia-wallpaper.png"
+
+[widget.clock]
+anchor = true
+
+[widget.tray]
+capsule = true
+hide_passive = false
+match_adjacent_spacing = true
+scale = 1.5
+
+[widget.workspaces]
+label_source = "name"
+max_label_chars = 8
+scale = 1.3500000000000001

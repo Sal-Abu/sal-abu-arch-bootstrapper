@@ -1,0 +1,14 @@
+# ~/.config/noctalia/switch-user.toml
+# Bar button that switches to another user's session, or opens a login
+# screen for a user who isn't logged in (scripts/switch-user.sh): greetd's
+# switch-user greeter, or SDDM/LightDM.
+# Noctalia loads every *.toml in this folder. The button is placed in the bar
+# by the `center` list in config.toml.
+
+[widget.switch-user]
+type = "custom_button"
+glyph = "users"
+tooltip = "Switch user"
+
+[widget.switch-user.actions]
+left = "exec ~/.config/noctalia/scripts/switch-user.sh"

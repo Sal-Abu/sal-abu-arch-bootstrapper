@@ -1,0 +1,8 @@
+# ~/.config/yazi/keymap.toml
+# Extra yazi keys, added in front of the defaults.
+
+# F F: search file contents with yafg (ripgrep + fzf). Ctrl+T in the search
+# switches between ripgrep and fzf matching.
+[[mgr.prepend_keymap]]
+on  = [ "F", "F" ]
+run = "plugin yafg"

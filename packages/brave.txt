@@ -1,0 +1,2 @@
+# brave: default browser ($BROWSER, SUPER+B).
+aur:brave-bin

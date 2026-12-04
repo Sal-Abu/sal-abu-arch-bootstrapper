@@ -1,0 +1,6 @@
+{
+  "settings.script.label": "gsr-record script",
+  "settings.script.description": "Path to the gsr-record script the widget runs on click.",
+  "settings.hide_idle.label": "Hide when idle",
+  "settings.hide_idle.description": "Only show the widget while a recording is running."
+}

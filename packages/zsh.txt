@@ -1,0 +1,6 @@
+# zsh: login shell with config in ~/.config/zsh.
+zsh
+zsh-autosuggestions
+zsh-syntax-highlighting
+fzf                         # Ctrl+R / Ctrl+T in zsh
+bat                         # fzf previews

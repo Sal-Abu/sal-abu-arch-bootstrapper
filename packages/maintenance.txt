@@ -1,0 +1,4 @@
+# maintenance: cache cleanup, mirror refresh, disk health.
+pacman-contrib              # paccache (weekly cache cleanup), checkupdates
+reflector                   # weekly mirror list refresh
+smartmontools               # disk health (smartctl)

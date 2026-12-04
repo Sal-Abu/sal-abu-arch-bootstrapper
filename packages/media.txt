@@ -1,0 +1,10 @@
+# media: music, video and document viewers.
+vlc
+vlc-plugins-all
+strawberry                  # music player (GStreamer backend)
+gst-plugins-good
+gst-plugins-bad
+gst-libav                   # FLAC/AAC/Opus etc. in Strawberry
+zathura
+zathura-pdf-mupdf           # PDF/EPUB viewer for SUPER+R
+wofi                        # SUPER+R book picker

@@ -1,0 +1,9 @@
+# cli: command-line tools used by the configs and aliases.
+ripgrep
+fd
+git-delta                   # git pager (config/git/config)
+yt-dlp                      # mget alias
+btop
+trash-cli                   # trash from the command line
+man-db
+man-pages

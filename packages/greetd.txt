@@ -1,0 +1,4 @@
+# greetd: login manager with the Noctalia greeter (both in [extra]).
+greetd
+noctalia-greeter            # greeter UI + its wlroots compositor (noctalia-greeter-session)
+aur:pam-fde-boot-pw-git     # unlocks gnome-keyring with the LUKS password on autologin (install.sh adds it only for LUKS + sd-encrypt + gnome-keyring)

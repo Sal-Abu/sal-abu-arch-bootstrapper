@@ -1,0 +1,17 @@
+# /etc/systemd/system/greetd-switch-user.service: second login screen for
+# switching users under greetd. Not enabled; started on demand by
+# ~/.config/noctalia/scripts/switch-user.sh.
+
+[Unit]
+Description=greetd login screen for switching users
+After=systemd-user-sessions.service greetd.service
+
+# Service options as in the packaged greetd.service, minus Restart= (it runs
+# only on demand) and the display-manager alias.
+[Service]
+Type=simple
+ExecStart=/usr/bin/greetd --config /etc/greetd/switch-user.toml
+IgnoreSIGPIPE=no
+SendSIGHUP=yes
+TimeoutStopSec=30s
+KeyringMode=shared

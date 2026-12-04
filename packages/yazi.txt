@@ -1,0 +1,11 @@
+# yazi: terminal file manager (filemanager.sh, SUPER+F) and its previewers.
+yazi
+ffmpegthumbnailer           # video thumbnails
+7zip                        # archive previews
+poppler                     # PDF previews
+zoxide                      # z jump
+resvg                       # SVG previews
+imagemagick                 # image previews
+chafa                       # image previews without graphics protocol
+fzf                         # yafg plugin
+ripgrep                     # yafg plugin

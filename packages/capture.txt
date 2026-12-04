@@ -1,0 +1,5 @@
+# capture: screen-text OCR (SUPER+C). Screenshots and recording come with Noctalia.
+grim
+slurp                       # region selection
+tesseract
+tesseract-data-eng
