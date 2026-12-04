@@ -24,8 +24,8 @@ Hyprland desktop (or a lean Arch-based server), with one interactive script.
 ## Quick start
 
 ```bash
-git clone <this repository> ~/dotfiles && cd ~/dotfiles
-bash install.sh   # interactive
+git clone https://github.com/Sal-Abu/sal-abu-arch-bootstrapper.git && cd ~/sals-arch-bootstrapper
+bash install.sh 
 ```
 
 ## Launch options
@@ -37,9 +37,7 @@ bash install.sh   # interactive
 
 ## Scripts
 
-The SUPER+key launcher scripts live in their own repository:
-<https://github.com/Sal-Abu/sal-abu-scripts>. The installer offers to clone it into a
-folder you choose and points the Hyprland binds at its `keybound/` folder.
+This installation also gives the option of installing some shell scripts of mine that live in their ![own repository](https://github.com/Sal-Abu/sal-abu-scripts): The installer offers to clone it into a folder you choose. 
 
 ## Safe on existing systems
 
@@ -51,4 +49,4 @@ to undo the change. A summary of every choice is shown before anything runs.
 ## More
 
 [GUIDE.md](GUIDE.md) covers the components, the manual equivalent of every
-step, keybindings, troubleshooting and the repository layout.
+step, keybindings, troubleshooting and the repository layout. (Or it will once I add it to this repo)
