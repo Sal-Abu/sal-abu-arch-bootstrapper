@@ -26,7 +26,7 @@ Hyprland desktop (or a lean Arch-based server), with one interactive script.
 ## Quick start
 
 ```bash
-git clone https://github.com/Sal-Abu/sal-abu-arch-bootstrapper.git && cd ~/sals-arch-bootstrapper
+git clone https://github.com/Sal-Abu/sal-abu-arch-bootstrapper.git && cd ~/sal-abu-arch-bootstrapper
 bash install.sh 
 ```
 
